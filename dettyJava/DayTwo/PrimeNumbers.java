@@ -1,5 +1,5 @@
 import java.util.Scanner;
-public class PrimeNumber{
+public class PrimeNumbers{
 public static void main(String[] args){
 Scanner input = new Scanner(System.in);
 
@@ -15,9 +15,9 @@ count +=1;
 if (count ==0){
 System.out.println(number + " is a prime number." );
 System.out.println("The prime numbers between 1 and " + number + " is: " );
-for(int numberr =2; numberr < number; numberr++){
+for(int numberr = 2; numberr < number; numberr++){
 int isPrime =0;
-for(int indexx =1; indexx < numberr; indexx++){
+for(int indexx = 2; indexx < numberr; indexx++){
 if ( numberr % indexx ==0){
 isPrime+=1;
 }

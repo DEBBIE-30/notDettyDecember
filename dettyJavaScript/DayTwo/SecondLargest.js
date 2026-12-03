@@ -1,4 +1,4 @@
-function secondLargest(array) {
+function SecondLargest(array) {
     let largest = array[0];
     for (let index = 1; index < array.length; index++) {
         if (array[index] > largest) {
